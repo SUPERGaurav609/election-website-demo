@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#grad)" rx="16"/>
+  
+      <rect x="40" y="25" width="320" height="150" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="60" y="50" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0c2340">मेरे क्षेत्र के काम (वार्ड/पंचायत)</text>
+      
+      <rect x="60" y="65" width="85" height="25" rx="6" fill="#f26522"/>
+      <text x="72" y="81" font-family="sans-serif" font-size="10" font-weight="bold" fill="#ffffff">वार्ड नं. 08</text>
+      
+      <rect x="155" y="65" width="85" height="25" rx="6" fill="#f1f5f9"/>
+      <text x="170" y="81" font-family="sans-serif" font-size="10" fill="#475569">ग्राम पंचायत</text>
+      
+      <rect x="250" y="65" width="85" height="25" rx="6" fill="#f1f5f9"/>
+      <text x="265" y="81" font-family="sans-serif" font-size="10" fill="#475569">ब्लॉक स्तर</text>
+      
+      <rect x="60" y="100" width="280" height="60" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+      <text x="75" y="120" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0c2340">वार्ड 08 में कुल 6 विकास योजनाएं सक्रिय</text>
+      <text x="75" y="136" font-family="sans-serif" font-size="10" fill="#16a34a">✓ 4 कार्य सफलतापूर्वक पूर्ण</text>
+      <text x="75" y="150" font-family="sans-serif" font-size="10" fill="#f59e0b">⏳ 2 कार्य वर्तमान में प्रगति पर</text>
+    
+</svg>

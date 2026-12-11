@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0891b2" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0e7490" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#grad)" rx="16"/>
+  
+      <rect x="40" y="25" width="320" height="150" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="60" y="48" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0c2340">फोटो गैलरी (कार्यक्रम व निरीक्षण)</text>
+      
+      <rect x="60" y="60" width="85" height="65" rx="8" fill="#e0f2fe"/>
+      <circle cx="85" cy="85" r="12" fill="#38bdf8"/>
+      <path d="M65 115l25-20 25 15 25-25v30H65z" fill="#0284c7"/>
+      
+      <rect x="155" y="60" width="85" height="65" rx="8" fill="#f0fdf4"/>
+      <circle cx="180" cy="85" r="12" fill="#4ade80"/>
+      <path d="M160 115l25-18 25 12 25-20v26h-75z" fill="#16a34a"/>
+      
+      <rect x="250" y="60" width="85" height="65" rx="8" fill="#fef3c7"/>
+      <circle cx="275" cy="85" r="12" fill="#facc15"/>
+      <path d="M255 115l25-15 25 10 25-18v23h-75z" fill="#d97706"/>
+      
+      <text x="60" y="152" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0891b2">📷 500+ हाई-रेजोल्यूशन तस्वीरें उपलब्ध</text>
+    
+</svg>

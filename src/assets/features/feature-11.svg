@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#grad)" rx="16"/>
+  
+      <rect x="40" y="25" width="320" height="150" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="60" y="48" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0c2340">जनता की राय: क्षेत्र में सबसे जरूरी कार्य क्या है?</text>
+      
+      <rect x="60" y="60" width="280" height="26" rx="6" fill="#f1f5f9"/>
+      <rect x="60" y="60" width="190" height="26" rx="6" fill="#e0e7ff"/>
+      <text x="70" y="77" font-family="sans-serif" font-size="10" font-weight="bold" fill="#312e81">सड़क व जल निकासी (68%)</text>
+      
+      <rect x="60" y="92" width="280" height="26" rx="6" fill="#f1f5f9"/>
+      <rect x="60" y="92" width="70" height="26" rx="6" fill="#e0e7ff"/>
+      <text x="70" y="109" font-family="sans-serif" font-size="10" fill="#312e81">स्वास्थ्य केंद्र व एम्बुलेंस (24%)</text>
+      
+      <rect x="60" y="124" width="280" height="26" rx="6" fill="#f1f5f9"/>
+      <rect x="60" y="124" width="30" height="26" rx="6" fill="#e0e7ff"/>
+      <text x="70" y="141" font-family="sans-serif" font-size="10" fill="#312e81">पार्क व खेल मैदान (8%)</text>
+      
+      <text x="60" y="165" font-family="sans-serif" font-size="9" fill="#64748b">कुल मत: 3,850 • लाइव जनमत सर्वेक्षण</text>
+    
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="200" fill="url(#grad)" rx="16"/>
+  
+      <rect x="40" y="25" width="320" height="150" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+      <text x="60" y="50" font-family="sans-serif" font-size="13" font-weight="bold" fill="#0c2340">आगामी सार्वजनिक कार्यक्रम</text>
+      
+      <rect x="60" y="65" width="55" height="55" rx="10" fill="#f5f3ff" stroke="#ddd6fe"/>
+      <text x="72" y="88" font-family="sans-serif" font-size="16" font-weight="extrabold" fill="#7c3aed">15</text>
+      <text x="70" y="105" font-family="sans-serif" font-size="10" font-weight="bold" fill="#7c3aed">अक्टूबर</text>
+      
+      <text x="125" y="80" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0c2340">भव्य जनसंवाद व सम्मान समारोह</text>
+      <text x="125" y="98" font-family="sans-serif" font-size="10" fill="#64748b">📍 स्थान: ब्लॉक सभागार | ⏰ प्रातः 11:00 बजे</text>
+      
+      <rect x="60" y="130" width="280" height="30" rx="6" fill="#7c3aed"/>
+      <text x="125" y="150" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff">कार्यक्रम का विवरण देखें (Details)</text>
+    
+</svg>

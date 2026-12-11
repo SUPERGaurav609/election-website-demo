@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#bg3)"/>
+
+  <!-- Top Header Bar inside SVG -->
+  <rect x="25" y="25" width="550" height="42" rx="10" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.15"/>
+  <circle cx="50" cy="46" r="12" fill="#10b981"/>
+  <path d="M 45 46 L 49 50 L 56 42" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="75" y="50" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">विकास कार्य - डिजिटल साक्ष्य व प्रगति रिकॉर्ड</text>
+  <rect x="450" y="34" width="105" height="24" rx="6" fill="#f26522"/>
+  <text x="502" y="50" fill="#ffffff" font-family="sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle">100% पारदर्शी</text>
+
+  <!-- Project 1 Card: Road Construction -->
+  <g transform="translate(25, 80)" filter="url(#shadow3)">
+    <rect width="260" height="150" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect width="260" height="65" rx="12" fill="#334155"/>
+    <path d="M 70 65 L 115 15 L 140 15 L 185 65 Z" fill="#475569"/>
+    <path d="M 127 20 V 30 M 127 38 V 48 M 127 55 V 65" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3 3"/>
+    <rect x="12" y="10" width="55" height="18" rx="4" fill="#10b981"/>
+    <text x="39" y="22" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">✓ पूर्ण कार्य</text>
+    
+    <text x="14" y="90" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">मुख्य संपर्क मार्ग निर्माण</text>
+    <text x="14" y="108" fill="#94a3b8" font-family="sans-serif" font-size="10">ग्राम पंचायत • वार्ड संख्या 03</text>
+    <text x="14" y="132" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="bold">स्वीकृत बजट: ₹ 14.50 लाख</text>
+  </g>
+
+  <!-- Project 2 Card: Solar Street Lights -->
+  <g transform="translate(315, 80)" filter="url(#shadow3)">
+    <rect width="260" height="150" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <rect width="260" height="65" rx="12" fill="#1e3a5f"/>
+    <circle cx="130" cy="32" r="20" fill="#f59e0b" opacity="0.2"/>
+    <circle cx="130" cy="32" r="12" fill="#f59e0b"/>
+    <path d="M 130 14 V 8 M 130 50 V 56 M 112 32 H 106 M 148 32 H 154" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+    <rect x="12" y="10" width="55" height="18" rx="4" fill="#3b82f6"/>
+    <text x="39" y="22" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">⚙️ प्रगति पर</text>
+
+    <text x="14" y="90" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">सोलर स्ट्रीट लाइट स्थापना</text>
+    <text x="14" y="108" fill="#94a3b8" font-family="sans-serif" font-size="10">50 सोलर लाइट्स • वार्ड 01 से 05</text>
+    <text x="14" y="132" fill="#38bdf8" font-family="sans-serif" font-size="11" font-weight="bold">स्वीकृत बजट: ₹ 8.20 लाख</text>
+  </g>
+
+  <!-- Bottom Analytics Bar -->
+  <g transform="translate(25, 250)" filter="url(#shadow3)">
+    <rect width="550" height="85" rx="12" fill="#0c2340" stroke="#f26522" stroke-width="1.5"/>
+    <g transform="translate(25, 20)">
+      <text x="0" y="14" fill="#94a3b8" font-family="sans-serif" font-size="10.5">कुल स्वीकृत कार्य</text>
+      <text x="0" y="42" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="extrabold">148+</text>
+    </g>
+    <line x1="160" y1="15" x2="160" y2="70" stroke="#334155" stroke-width="1"/>
+    <g transform="translate(190, 20)">
+      <text x="0" y="14" fill="#94a3b8" font-family="sans-serif" font-size="10.5">पूर्ण कार्य प्रतिशत</text>
+      <text x="0" y="42" fill="#10b981" font-family="sans-serif" font-size="20" font-weight="extrabold">94.2%</text>
+    </g>
+    <line x1="340" y1="15" x2="340" y2="70" stroke="#334155" stroke-width="1"/>
+    <g transform="translate(370, 20)">
+      <text x="0" y="14" fill="#94a3b8" font-family="sans-serif" font-size="10.5">जनता संतुष्टि स्कोर</text>
+      <text x="0" y="42" fill="#f59e0b" font-family="sans-serif" font-size="20" font-weight="extrabold">★ 4.9/5</text>
+    </g>
+  </g>
+</svg>

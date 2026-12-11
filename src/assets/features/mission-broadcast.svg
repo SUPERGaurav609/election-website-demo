@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2340"/>
+      <stop offset="60%" stop-color="#162e52"/>
+      <stop offset="100%" stop-color="#0a8543"/>
+    </linearGradient>
+    <filter id="shadow2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="600" height="360" rx="20" fill="url(#bg2)"/>
+
+  <!-- Broadcast Waves -->
+  <circle cx="150" cy="180" r="70" fill="none" stroke="#f26522" stroke-width="1.5" opacity="0.4"/>
+  <circle cx="150" cy="180" r="110" fill="none" stroke="#f26522" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.3"/>
+  <circle cx="150" cy="180" r="150" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="8 8" opacity="0.2"/>
+
+  <!-- Megaphone Device -->
+  <g transform="translate(120, 150)" filter="url(#shadow2)">
+    <circle cx="30" cy="30" r="46" fill="#ffffff" opacity="0.1"/>
+    <circle cx="30" cy="30" r="36" fill="#f26522"/>
+    <path d="M 20 26 L 33 20 L 41 16 V 44 L 33 40 L 20 34 Z" fill="#ffffff"/>
+    <path d="M 23 34 V 42 H 28 V 34" fill="#ffffff"/>
+    <path d="M 45 23 C 49 26, 49 34, 45 37" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- Notification Cards on Right -->
+  <g transform="translate(300, 45)" filter="url(#shadow2)">
+    <rect width="260" height="70" rx="14" fill="#ffffff" fill-opacity="0.95"/>
+    <circle cx="32" cy="35" r="16" fill="#f26522"/>
+    <text x="32" y="40" fill="#ffffff" font-family="sans-serif" font-size="14" text-anchor="middle">📢</text>
+    <text x="60" y="28" fill="#0c2340" font-family="sans-serif" font-size="12" font-weight="bold">सीधा संदेश (पुश नोटिफिकेशन)</text>
+    <text x="60" y="45" fill="#475569" font-family="sans-serif" font-size="10.5">हर नागरिक के फोन पर तुरंत सूचना</text>
+    <rect x="60" y="51" width="65" height="12" rx="4" fill="#10b981" fill-opacity="0.15"/>
+    <text x="92" y="60" fill="#059669" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">100% पहुंच</text>
+  </g>
+
+  <g transform="translate(300, 135)" filter="url(#shadow2)">
+    <rect width="260" height="70" rx="14" fill="#ffffff" fill-opacity="0.95"/>
+    <circle cx="32" cy="35" r="16" fill="#2563eb"/>
+    <text x="32" y="40" fill="#ffffff" font-family="sans-serif" font-size="14" text-anchor="middle">💬</text>
+    <text x="60" y="28" fill="#0c2340" font-family="sans-serif" font-size="12" font-weight="bold">व्हाट्सएप एवं SMS अलर्ट</text>
+    <text x="60" y="45" fill="#475569" font-family="sans-serif" font-size="10.5">त्योहार, बैठक एवं कार्यक्रम संदेश</text>
+    <rect x="60" y="51" width="75" height="12" rx="4" fill="#2563eb" fill-opacity="0.15"/>
+    <text x="97" y="60" fill="#2563eb" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">ऑटोमेटेड ब्रॉडकास्ट</text>
+  </g>
+
+  <g transform="translate(300, 225)" filter="url(#shadow2)">
+    <rect width="260" height="70" rx="14" fill="#ffffff" fill-opacity="0.95"/>
+    <circle cx="32" cy="35" r="16" fill="#0a8543"/>
+    <text x="32" y="40" fill="#ffffff" font-family="sans-serif" font-size="14" text-anchor="middle">📊</text>
+    <text x="60" y="28" fill="#0c2340" font-family="sans-serif" font-size="12" font-weight="bold">जनता की राय एवं सर्वे</text>
+    <text x="60" y="45" fill="#475569" font-family="sans-serif" font-size="10.5">लाइव पोल और सटीक जनसमर्थन</text>
+    <rect x="60" y="51" width="65" height="12" rx="4" fill="#0a8543" fill-opacity="0.15"/>
+    <text x="92" y="60" fill="#0a8543" font-family="sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle">लाइव रिजल्ट</text>
+  </g>
+
+  <!-- Bottom Left Label -->
+  <g transform="translate(30, 290)" filter="url(#shadow2)">
+    <rect width="210" height="42" rx="10" fill="#0c2340" stroke="#f26522" stroke-width="1.5"/>
+    <text x="15" y="26" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">⚡ बिना एल्गोरिदम सीधा संपर्क</text>
+  </g>
+</svg>
