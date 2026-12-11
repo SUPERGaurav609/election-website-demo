@@ -739,7 +739,7 @@ export default function HomePage({ onOpenDemoModal }) {
       {/* ========================================================
           8. ADMIN PANEL SECTION
       ======================================================== */}
-      <section id="admin-panel" className="max-w-7xl mx-auto px-4 sm:px-6 pt-10">
+      <section id="admin-panel" className="max-w-7xl mx-auto px-4 sm:px-6 pt-5">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-12">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 text-white font-bold text-base">
             <HiOutlineComputerDesktop className="w-5 h-5 text-amber-400" />
@@ -832,7 +832,7 @@ export default function HomePage({ onOpenDemoModal }) {
       {/* ========================================================
           9. LIVE DEMO SECTION (Zigzag Video Recordings & Features)
       ======================================================== */}
-      <section id="live-demo" className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 pb-10 scroll-mt-24">
+      <section id="live-demo" className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-4 scroll-mt-24">
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-[#0a8543] font-bold text-base shadow-xs">
             <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
@@ -1055,14 +1055,14 @@ export default function HomePage({ onOpenDemoModal }) {
       {/* ========================================================
           9B. TIER PLANS SECTION (MP / MLA / Cllr. / Pradhan)
       ======================================================== */}
-      <section id="plans" className="max-w-7xl mx-auto px-4 sm:px-6 pt-12 scroll-mt-24">
+      <section id="plans" className="max-w-7xl mx-auto px-4 sm:px-6 pt-6 scroll-mt-24">
         <TierPlansSection onOpenDemoModal={onOpenDemoModal} />
       </section>
 
       {/* ========================================================
           10. FREQUENTLY ASKED QUESTIONS (FAQ Accordion)
       ======================================================== */}
-      <section id="contact-faq" className="max-w-4xl mx-auto px-4 sm:px-6 pt-10">
+      <section id="contact-faq" className="max-w-4xl mx-auto px-4 sm:px-6 pt-5">
         <div className="text-center space-y-4 mb-10">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-50 border border-orange-200 text-[#f26522] font-bold text-base">
             <HiOutlineQuestionMarkCircle className="w-5 h-5" />
@@ -1110,7 +1110,7 @@ export default function HomePage({ onOpenDemoModal }) {
       {/* ========================================================
           11. FINAL CTA SECTION (Mission 2027)
       ======================================================== */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-10">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-5">
         <div className="rounded-3xl bg-gradient-to-br from-[#0c2340] via-[#103058] to-[#040f1c] text-white p-8 sm:p-16 shadow-2xl relative overflow-hidden text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md text-amber-300 font-bold text-base border border-white/15">
             <HiOutlineSparkles className="w-5 h-5 text-[#f26522]" />

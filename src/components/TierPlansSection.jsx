@@ -60,27 +60,27 @@ export default function TierPlansSection({ onOpenDemoModal }) {
             >
               <div>
                 {/* Plan Name Header */}
-                <div className={`px-5 py-5 text-center ${getHeaderClass(plan.headerStyle)}`}>
-                  <p className="text-xs sm:text-sm font-extrabold tracking-widest uppercase opacity-90">
+                <div className={`px-4 py-3.5 text-center ${getHeaderClass(plan.headerStyle)}`}>
+                  <p className="text-[11px] font-extrabold tracking-widest uppercase opacity-90">
                     {plan.tier}
                   </p>
-                  <h3 className="text-4xl font-black tracking-tight mt-1">
+                  <h3 className="text-2xl font-black tracking-tight mt-0.5">
                     {plan.title}
                   </h3>
-                  <p className="text-sm sm:text-base font-bold text-white/95 mt-1">
+                  <p className="text-xs font-bold text-white/95 mt-0.5">
                     {plan.subtitle}
                   </p>
                 </div>
 
-                {/* Body: Contact Team Line + 4 Key Points */}
-                <div className="p-5 sm:p-6 space-y-5">
-                  <div className="rounded-2xl bg-orange-50/80 border border-orange-200 group-hover:bg-orange-100/80 group-hover:border-[#f26522] px-4 py-4 text-center transition-all">
-                    <p className="text-base sm:text-lg font-extrabold text-[#0c2340] leading-snug">
+                {/* Body: Contact Team Line + Key Points */}
+                <div className="p-4 space-y-3">
+                  <div className="rounded-xl bg-orange-50/80 border border-orange-200 group-hover:bg-orange-100/80 group-hover:border-[#f26522] px-3 py-2.5 text-center transition-all">
+                    <p className="text-sm font-extrabold text-[#0c2340] leading-snug">
                       {plan.priceLabel}
                     </p>
                   </div>
 
-                  <ul className="space-y-3 pt-2 border-t border-dashed border-slate-200 text-base font-bold text-slate-800">
+                  <ul className="space-y-2 pt-2 border-t border-dashed border-slate-200 text-sm font-bold text-slate-800">
                     {plan.features.map((feat, idx) => (
                       <li key={idx} className="flex items-center gap-2.5">
                         <span className="h-6 w-6 rounded-full bg-emerald-50 border border-emerald-200 text-[#0a8543] flex items-center justify-center shrink-0">
