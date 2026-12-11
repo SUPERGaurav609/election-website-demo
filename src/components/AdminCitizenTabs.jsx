@@ -14,7 +14,7 @@ export default function AdminCitizenTabs({ onOpenDemoModal }) {
   const brand = getBrandInfo(lang);
 
 
-  
+
   const adminFeatures = lang === 'en' ? [
     "Constituent & Cadre Directory",
     "Jan Samasya Redressal Queue & Delegation",
