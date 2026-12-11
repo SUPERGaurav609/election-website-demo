@@ -759,11 +759,12 @@ export const getTierPlans = () => [
     subtitle: "Member of Parliament",
     headerStyle: "orange",
     popular: false,
-    priceLabel: "Know about Based Plan please Contact our teams",
+    priceLabel: "₹1,25,000",
     features: [
-      "Branded App + Website",
+      "Branded app",
+      "Personalized Website",
       "Vikas Darpan Office Suite",
-      "Voter List + Booth Report",
+      "Voter List",
       "Staff Training"
     ]
   },
@@ -774,41 +775,44 @@ export const getTierPlans = () => [
     subtitle: "Member of Legislative Assembly",
     headerStyle: "navy",
     popular: true,
-    priceLabel: "Know about Based Plan please Contact our teams",
+    priceLabel: "₹75,000",
     features: [
-      "Branded App + Website",
+      "Branded app",
+      "Personalized Website",
       "Vikas Darpan Office Suite",
-      "Voter List + Booth Report",
+      "Voter List",
       "Staff Training"
     ]
   },
   {
     id: "cllr",
     tier: "TIER 3",
-    title: "Cllr.",
-    subtitle: "Nagar Panchayat & Councillor",
+    title: "Chairman",
+    subtitle: "Nagar Palika / Nagar Panchayat",
     headerStyle: "green",
     popular: false,
-    priceLabel: "Know about Based Plan please Contact our teams",
+    priceLabel: "₹50,000",
     features: [
-      "Branded App + Website",
+      "Branded app",
+      "Personalized Website",
       "Vikas Darpan Office Suite",
-      "Voter List + Booth Report",
+      "Voter List",
       "Staff Training"
     ]
   },
   {
     id: "pradhan",
     tier: "TIER 4",
-    title: "Pradhan",
-    subtitle: "Pradhan & Sarpanch",
+    title: "Pradhan/Parshad",
+    subtitle: "Pradhan, Sarpanch & Parshad",
     headerStyle: "orange",
     popular: false,
-    priceLabel: "Know about Based Plan please Contact our teams",
+    priceLabel: "₹30,000",
     features: [
-      "Branded App + Website",
+      "Branded app",
+      "Personalized Website",
       "Vikas Darpan Office Suite",
-      "Voter List + Booth Report",
+      "Voter List",
       "Staff Training"
     ]
   }
