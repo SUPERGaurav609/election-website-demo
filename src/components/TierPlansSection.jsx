@@ -60,31 +60,39 @@ export default function TierPlansSection({ onOpenDemoModal }) {
             >
               <div>
                 {/* Plan Name Header */}
-                <div className={`px-4 py-3.5 text-center ${getHeaderClass(plan.headerStyle)}`}>
-                  <p className="text-[11px] font-extrabold tracking-widest uppercase opacity-90">
+                <div className={`px-4 py-2.5 text-center ${getHeaderClass(plan.headerStyle)}`}>
+                  <p className="text-[10px] font-extrabold tracking-widest uppercase opacity-90">
                     {plan.tier}
                   </p>
-                  <h3 className="text-2xl font-black tracking-tight mt-0.5">
+                  <h3 className="text-xl font-black tracking-tight mt-0">
                     {plan.title}
                   </h3>
-                  <p className="text-xs font-bold text-white/95 mt-0.5">
+                  <p className="text-[11px] font-bold text-white/95 mt-0">
                     {plan.subtitle}
                   </p>
                 </div>
 
                 {/* Body: Contact Team Line + Key Points */}
-                <div className="p-4 space-y-3">
-                  <div className="rounded-xl bg-orange-50/80 border border-orange-200 group-hover:bg-orange-100/80 group-hover:border-[#f26522] px-3 py-2.5 text-center transition-all">
-                    <p className="text-base sm:text-lg font-black text-[#0c2340] leading-snug">
+                <div className="p-3 space-y-2.5">
+                  <div className="rounded-xl bg-orange-50/80 border border-orange-200 group-hover:bg-orange-100/80 group-hover:border-[#f26522] px-2.5 py-2 text-center transition-all">
+                    <p className="text-[11px] font-bold text-slate-500 leading-snug">
+                      <span className="mr-1">Regular price</span>
+                      <span className="line-through decoration-2">{plan.listPriceLabel}</span>
+                    </p>
+                    <p className="text-[9px] font-extrabold uppercase tracking-wider text-[#f26522] mt-0.5">Limited-time offer</p>
+                    <p className="text-lg font-black text-[#0c2340] leading-snug">
                       {plan.priceLabel}
+                    </p>
+                    <p className="mt-1.5 rounded-lg border-2 border-amber-500 bg-yellow-300 px-2 py-2 text-[11px] sm:text-xs font-black leading-snug text-amber-950 shadow-md">
+                      Offer valid till 31 Dec 2026. Terms and conditions apply.
                     </p>
                   </div>
 
-                  <ul className="space-y-2 pt-2 border-t border-dashed border-slate-200 text-sm font-bold text-slate-800">
+                  <ul className="space-y-1.5 pt-2 border-t border-dashed border-slate-200 text-[13px] font-bold text-slate-800">
                     {plan.features.map((feat, idx) => (
                       <li key={idx} className="flex items-center gap-2.5">
-                        <span className="h-6 w-6 rounded-full bg-emerald-50 border border-emerald-200 text-[#0a8543] flex items-center justify-center shrink-0">
-                          <HiOutlineCheck className="w-4 h-4 stroke-[2.5]" />
+                        <span className="h-5 w-5 rounded-full bg-emerald-50 border border-emerald-200 text-[#0a8543] flex items-center justify-center shrink-0">
+                          <HiOutlineCheck className="w-3.5 h-3.5 stroke-[2.5]" />
                         </span>
                         <span>{feat}</span>
                       </li>
@@ -95,13 +103,13 @@ export default function TierPlansSection({ onOpenDemoModal }) {
 
               {/* Action Buttons: Enquiry + WhatsApp + Call */}
               <div
-                className="px-5 sm:px-6 pb-6 pt-4 bg-slate-50/70 border-t border-slate-100 space-y-2.5"
+                className="px-4 pb-4 pt-3 bg-slate-50/70 border-t border-slate-100 space-y-2"
                 onClick={(e) => e.stopPropagation()}
               >
                 <button
                   type="button"
                   onClick={() => onOpenDemoModal(planLabel)}
-                  className={`group/btn w-full py-3.5 px-4 rounded-xl text-white font-extrabold text-base shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer ${
+                  className={`group/btn w-full py-3 px-4 rounded-xl text-white font-extrabold text-sm shadow-sm hover:shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer ${
                     plan.popular
                       ? 'bg-[#0c2340] hover:bg-[#16365f]'
                       : 'bg-[#f26522] hover:bg-orange-600'
@@ -116,7 +124,7 @@ export default function TierPlansSection({ onOpenDemoModal }) {
                     href={waUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="py-3 px-3 rounded-xl bg-emerald-50 hover:bg-[#0a8543] text-[#0a8543] hover:text-white border border-emerald-200 font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5 transition-all"
+                    className="py-2.5 px-2 rounded-xl bg-emerald-50 hover:bg-[#0a8543] text-[#0a8543] hover:text-white border border-emerald-200 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition-all"
                   >
                     <FaWhatsapp className="w-5 h-5 shrink-0" />
                     <span>WhatsApp</span>
@@ -124,7 +132,7 @@ export default function TierPlansSection({ onOpenDemoModal }) {
 
                   <a
                     href={`tel:${CONTACT_INFO.phoneRaw}`}
-                    className="py-3 px-3 rounded-xl bg-white hover:bg-[#0c2340] text-[#0c2340] hover:text-white border border-slate-200 font-extrabold text-sm sm:text-base flex items-center justify-center gap-1.5 transition-all"
+                    className="py-2.5 px-2 rounded-xl bg-white hover:bg-[#0c2340] text-[#0c2340] hover:text-white border border-slate-200 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition-all"
                   >
                     <HiOutlinePhone className="w-5 h-5 shrink-0" />
                     <span>Call Now</span>

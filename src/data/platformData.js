@@ -759,6 +759,7 @@ export const getTierPlans = () => [
     subtitle: "Member of Parliament",
     headerStyle: "orange",
     popular: false,
+    listPriceLabel: "₹3,75,000",
     priceLabel: "₹1,25,000",
     features: [
       "Branded app",
@@ -775,6 +776,7 @@ export const getTierPlans = () => [
     subtitle: "Member of Legislative Assembly",
     headerStyle: "navy",
     popular: true,
+    listPriceLabel: "₹2,25,000",
     priceLabel: "₹75,000",
     features: [
       "Branded app",
@@ -791,6 +793,7 @@ export const getTierPlans = () => [
     subtitle: "Nagar Palika / Nagar Panchayat",
     headerStyle: "green",
     popular: false,
+    listPriceLabel: "₹1,50,000",
     priceLabel: "₹50,000",
     features: [
       "Branded app",
@@ -807,6 +810,7 @@ export const getTierPlans = () => [
     subtitle: "Pradhan, Sarpanch & Parshad",
     headerStyle: "orange",
     popular: false,
+    listPriceLabel: "₹90,000",
     priceLabel: "₹30,000",
     features: [
       "Branded app",
