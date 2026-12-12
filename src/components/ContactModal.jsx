@@ -22,11 +22,28 @@ export default function ContactModal({ isOpen, onClose, selectedPlan = null }) {
 
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [whatsAppUrl, setWhatsAppUrl] = useState('');
 
   if (!isOpen) return null;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    setSubmitError('');
+
+    const whatsappText = [
+      'Vikas Darpan plan enquiry',
+      selectedPlan ? `Plan: ${selectedPlan}` : 'Request: Free demo',
+      `Name: ${formData.name}`,
+      `Phone: ${formData.phone}`,
+      formData.city ? `City / constituency: ${formData.city}` : '',
+      'Please contact me with more details.',
+    ].filter(Boolean).join('\n');
+    const whatsappUrl = `https://wa.me/${CONTACT_INFO.phoneRaw.replace(/\D/g, '')}?text=${encodeURIComponent(whatsappText)}`;
+    setWhatsAppUrl(whatsappUrl);
+
+    // Open synchronously from the submit click so browsers do not block WhatsApp.
+    window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
     setSubmitting(true);
 
     try {
@@ -34,41 +51,28 @@ export default function ContactModal({ isOpen, onClose, selectedPlan = null }) {
         name: formData.name,
         phone: formData.phone,
         constituency: formData.city,
-        state: 'उत्तर प्रदेश',
-        role: selectedPlan ? `प्लान पूछताछ: ${selectedPlan}` : 'फ्री डेमो अनुरोध (वेबसाइट)',
+        state: 'Uttar Pradesh',
+        role: selectedPlan ? `Plan enquiry: ${selectedPlan}` : 'Free demo request',
         message: selectedPlan ? `Plan Enquiry: ${selectedPlan}` : '',
         source: selectedPlan ? 'website_plan_enquiry' : 'website_demo_modal'
       });
+      setSubmitted(true);
+      confetti({
+        particleCount: 80,
+        spread: 70,
+        origin: { y: 0.6 }
+      });
     } catch (err) {
-      console.warn('Inquiry API error (continuing with WhatsApp):', err);
+      console.error('Inquiry submission failed:', err);
+      setSubmitError('Enquiry could not be submitted. Please retry, or continue with WhatsApp.');
+    } finally {
+      setSubmitting(false);
     }
-
-    setSubmitted(true);
-    setSubmitting(false);
-
-    confetti({
-      particleCount: 80,
-      spread: 70,
-      origin: { y: 0.6 }
-    });
-
-    const waText = encodeURIComponent(
-      `*नया ${selectedPlan ? 'प्लान व डेमो' : 'फ्री डेमो'} अनुरोध — विकास दर्पण*\n` +
-      `_आपकी आवाज़ | बेहतर कल की ओर — जनता से जनहित तक_\n\n` +
-      (selectedPlan ? `📋 चयनित प्लान: ${selectedPlan}\n` : '') +
-      `👤 नाम: ${formData.name}\n` +
-      `📞 मोबाइल नंबर: ${formData.phone}\n` +
-      (formData.city ? `📍 शहर / जिला: ${formData.city}\n` : '') +
-      `\nकृपया मुझे विकास दर्पण ${selectedPlan ? 'के इस प्लान की पूरी जानकारी' : 'ऐप और एडमिन पैनल का फ्री डेमो'} प्रदान करें।`
-    );
-
-    setTimeout(() => {
-      window.open(`https://wa.me/919198483820?text=${waText}`, '_blank');
-    }, 1200);
   };
-
   const handleClose = () => {
     setSubmitted(false);
+    setSubmitError('');
+    setWhatsAppUrl('');
     onClose();
   };
 
@@ -98,6 +102,17 @@ export default function ContactModal({ isOpen, onClose, selectedPlan = null }) {
             <p className="text-base text-slate-600 font-medium">
               आपकी जानकारी प्राप्त हो गई है। हमारी टीम जल्द ही आपसे <strong>{formData.phone}</strong> पर संपर्क करके डेमो दिखाएगी।
             </p>
+            {whatsAppUrl && (
+              <a
+                href={whatsAppUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-3 rounded-xl bg-[#25D366] hover:bg-[#0a8543] text-white font-bold text-base transition-all flex items-center justify-center gap-2"
+              >
+                <FaWhatsapp className="w-5 h-5" />
+                Open WhatsApp to Send
+              </a>
+            )}
             <div className="pt-2">
               <button
                 onClick={handleClose}
@@ -179,13 +194,23 @@ export default function ContactModal({ isOpen, onClose, selectedPlan = null }) {
 
               {/* Submit Button */}
               <div className="pt-2 space-y-2.5">
+                {submitError && (
+                  <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">
+                    {submitError}{' '}
+                    {whatsAppUrl && (
+                      <a href={whatsAppUrl} target="_blank" rel="noopener noreferrer" className="underline font-extrabold">
+                        Open WhatsApp
+                      </a>
+                    )}
+                  </div>
+                )}
                 <button
                   type="submit"
                   disabled={submitting}
                   className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#f26522] to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white font-extrabold text-lg shadow-lg hover:shadow-orange-500/40 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                 >
                   <HiOutlineSparkles className="w-5 h-5" />
-                  <span>{submitting ? 'भेजा जा रहा है...' : 'Book Free Demo'}</span>
+                  <span>{submitting ? 'Submitting...' : selectedPlan ? 'Submit Enquiry & Open WhatsApp' : 'Book Free Demo'}</span>
                   <HiOutlineArrowRight className="w-5 h-5" />
                 </button>
 

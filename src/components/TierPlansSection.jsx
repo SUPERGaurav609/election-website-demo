@@ -75,7 +75,7 @@ export default function TierPlansSection({ onOpenDemoModal }) {
                 {/* Body: Contact Team Line + Key Points */}
                 <div className="p-4 space-y-3">
                   <div className="rounded-xl bg-orange-50/80 border border-orange-200 group-hover:bg-orange-100/80 group-hover:border-[#f26522] px-3 py-2.5 text-center transition-all">
-                    <p className="text-sm font-extrabold text-[#0c2340] leading-snug">
+                    <p className="text-base sm:text-lg font-black text-[#0c2340] leading-snug">
                       {plan.priceLabel}
                     </p>
                   </div>
@@ -107,7 +107,7 @@ export default function TierPlansSection({ onOpenDemoModal }) {
                       : 'bg-[#f26522] hover:bg-orange-600'
                   }`}
                 >
-                  <span>Enquiry Now</span>
+                  <span>Book Now</span>
                   <HiOutlineArrowRight className="w-5 h-5 group-hover/btn:translate-x-1 transition-transform" />
                 </button>
 
