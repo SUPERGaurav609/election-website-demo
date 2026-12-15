@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #1e3a8a;
+  --brand-primary-dark: #172554;
+  --brand-primary-soft: #eff6ff;
+  --brand-primary-tint: #dbeafe;
+  --brand-primary-border: #bfdbfe;
+  --brand-accent: #ea580c;
+  --brand-accent-dark: #c2410c;
+  --brand-accent-soft: #fff7ed;
+  --brand-accent-tint: #ffedd5;
+  --brand-accent-border: #fed7aa;
+  --surface-light: #f8fafc;
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+}
+
+@theme inline {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+  --color-brand-primary-soft: var(--brand-primary-soft);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-dark: var(--brand-accent-dark);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --font-sans: "Plus Jakarta Sans", "Poppins", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--text-primary);
+  font-family: "Plus Jakarta Sans", "Poppins", "Noto Sans Devanagari", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.site-container {
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .site-container {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6s ease-in-out infinite;
+}
+
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-scale-in {
+  animation: scaleFadeIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.subtle-dot-bg {
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-gentle,
+  .animate-fade-slide-up,
+  .animate-scale-in {
+    animation: none !important;
+  }
+}
