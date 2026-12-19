@@ -282,9 +282,10 @@ export async function fetchSiteData(explicitSlug?: string): Promise<SiteData> {
     "Portal";
 
   const leaderName =
-    strOr(about.fullName) ||
-    strOr(wcIdentity.leaderName) ||
     strOr(rawBranding.leaderName) ||
+    strOr(tenantObj.leaderName) ||
+    strOr(wcIdentity.leaderName) ||
+    strOr(about.fullName) ||
     strOr(tenantObj.name) ||
     portalName;
 

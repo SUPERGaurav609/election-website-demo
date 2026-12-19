@@ -47,10 +47,16 @@ export default function Footer() {
       href: socialLinks.instagram || "",
       icon: <InstagramIcon className="h-4 w-4" />,
     },
-  ].filter((item) => Boolean(item.href));
+  ].map((item) => ({ ...item, href: item.href || "/social" }));
 
   return (
-    <footer className="bg-[var(--brand-primary)] text-white/90 border-t-4 border-[var(--brand-accent)]">
+    <footer
+      className="bg-slate-900 text-white/90 border-t-4 border-[var(--brand-accent)]"
+      style={{
+        backgroundColor: "#0F172A",
+        borderTopColor: (branding as any)?.primaryColor || (branding as any)?.accentColor || undefined,
+      }}
+    >
       {/* Clean Pre-Footer Citizen Support Bar */}
       <div className="bg-[var(--brand-primary-soft)] border-b border-[var(--brand-primary-border)]">
         <div className="site-container py-8">
@@ -125,7 +131,7 @@ export default function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={item.name}
-                    className="h-10 w-10 rounded-full bg-[var(--brand-primary-dark)] text-white border border-white/15 flex items-center justify-center hover:bg-[var(--brand-accent)] hover:border-[var(--brand-accent)] hover:-translate-y-1 transition-all duration-200"
+                    className="h-10 w-10 rounded-full bg-[var(--brand-primary-dark)] text-white border border-white/15 flex items-center justify-center hover:bg-slate-600 hover:border-slate-500 hover:-translate-y-1 transition-all duration-200"
                   >
                     {item.icon}
                   </a>
